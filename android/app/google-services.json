@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "474721726106",
+    "project_id": "fleetms-b621e",
+    "storage_bucket": "fleetms-b621e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:474721726106:android:0835b3f4241d86751e3923",
+        "android_client_info": {
+          "package_name": "com.example.driver_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBx9vVf19bIfqy6M0IXErEALciCRCh5tGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
